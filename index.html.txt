@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NVOENDELUS.COM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">NVOENDELUS.COM</div>
+        <nav>
+            <ul>
+                <li><a href="#">Početna</a></li>
+                <li><a href="#">O nama</a></li>
+                <li><a href="#">Projekti</a></li>
+                <li><a href="#">Donacije</a></li>
+                <li><a href="#">Novosti</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Dobrodošli na NVOENDELUS.COM</h1>
+            <p>Ovde možeš dodati svoj glavni opis i slike.</p>
+        </section>
+
+        <section class="projects">
+            <h2>Aktuelni Projekti</h2>
+            <div class="project-card">
+                <img src="images/projekat1.jpg" alt="Projekat 1">
+                <h3>Naziv projekta</h3>
+                <p>Kratak opis projekta...</p>
+                <a href="#">Više informacija</a>
+            </div>
+            <!-- Dodaj još projekata ovde -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 NVOENDELUS.COM | Sva prava zadržana</p>
+    </footer>
+</body>
+</html>
